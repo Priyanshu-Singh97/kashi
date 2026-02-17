@@ -4,6 +4,7 @@ import { HistorySection } from "@/components/HistorySection";
 import { CulturalSection } from "@/components/CulturalSection";
 import { UnexploredSection } from "@/components/UnexploredSection";
 import { GallerySection } from "@/components/GallerySection";
+import { GuidesPreview } from "@/components/GuidesPreview";
 import { MapSection } from "@/components/MapSection";
 import { BlogSection } from "@/components/BlogSection";
 import { AboutSection } from "@/components/AboutSection";
@@ -19,6 +20,7 @@ export default function Home() {
         <CulturalSection />
         <UnexploredSection />
         <GallerySection />
+        <GuidesPreview />
         <MapSection />
         <BlogSection />
         <AboutSection />

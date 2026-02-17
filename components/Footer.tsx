@@ -5,6 +5,7 @@ const quickLinks = [
   { label: "Spiritual Significance", href: "#cultural" },
   { label: "The Unexplored", href: "#unexplored" },
   { label: "Gallery", href: "#gallery" },
+  { label: "Local Guides", href: "/guides" },
   { label: "Blog", href: "#blog" },
   { label: "About", href: "#about" },
 ];

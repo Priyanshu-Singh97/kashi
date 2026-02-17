@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Poppins } from "next/font/google";
+import { ClientProviders } from "@/components/ClientProviders";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   description:
     "Discover the hidden temples, secret ghats, ancient mysteries, and untold stories of Kashi (Varanasi) - one of the oldest living cities in the world. Explore the unexplored.",
   keywords:
-    "Kashi, Varanasi, hidden temples, ghats, spiritual, ancient city, unexplored, mysteries, Ganga, heritage",
+    "Kashi, Varanasi, hidden temples, ghats, spiritual, ancient city, unexplored, mysteries, Ganga, heritage, local guides, chatbot",
   openGraph: {
     title: "Kashi - The Unexplored City",
     description:
@@ -42,7 +43,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${playfair.variable} ${poppins.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        <ClientProviders>{children}</ClientProviders>
+      </body>
     </html>
   );
 }
